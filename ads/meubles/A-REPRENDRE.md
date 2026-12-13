@@ -74,3 +74,9 @@ Note de passation : lire ce fichier au début de chaque nouvelle conversation, p
 ## Chambre garçon EGGER H1176 (13/12)
 - 3D validée : armoire 2000 sur tout le mur (jusqu'à la porte), lit 1200, chevet 450×450 2 tiroirs, pilier, bureau 1170 + étagère LED.
 - 4 photos Higgsfield livrées (4 crédits, solde 96,79). Étiquettes « CHAMBRE GARÇON ».
+
+## Chambre de travail EGGER U222 (13/12)
+- Croquis suivi à la lettre : bureau en L 1450 + retour 1200 collé au pilier gauche (pas de joue), support d'angle ; bureau 1130 × 600 + caisson 3 tiroirs 470 + niche basse devant le pilier droit ; fenêtre centrée (1450 | fenêtre | 1450).
+- Ajouts demandés par le client : étagères + petite niche au-dessus des 2 bureaux, petite niche sur le pilier droit.
+- 3D validée, 3 photos réalistes livrées (+ 3 premières photos d'une version précédente) : 6 crédits.
+- Solde Higgsfield 13/12 : 30,79 crédits. 4 vidéos Grok (60 crédits) ont été lancées à 15 h 50 hors de cette session.
