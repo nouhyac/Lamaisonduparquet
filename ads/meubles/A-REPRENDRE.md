@@ -80,3 +80,10 @@ Note de passation : lire ce fichier au début de chaque nouvelle conversation, p
 - Ajouts demandés par le client : étagères + petite niche au-dessus des 2 bureaux, petite niche sur le pilier droit.
 - 3D validée, 3 photos réalistes livrées (+ 3 premières photos d'une version précédente) : 6 crédits.
 - Solde Higgsfield 13/12 : 30,79 crédits. 4 vidéos Grok (60 crédits) ont été lancées à 15 h 50 hors de cette session.
+
+## Table de nuit atelier chêne + façade blanche (14/12)
+- Caisson chêne 17 mm (dessus sur les joues, dos, bandeau bas affleurant), tiroir encastré sans poignée (push), la façade blanche cache le chant de l'étagère, LED chaude en haut de la niche.
+- Cotes estimées sur photo : 550 × 420 × 400, façade 150 → à confirmer par le client.
+- 6 photos livrées : 3 tiroir en haut, 3 tiroir en bas (6 crédits). Scène 3D : scratchpad tn3d/tdn.html (?bas, ?open).
+- Correction du 13/12 : niche du bureau 1130 mise au niveau du bureau (1 crédit).
+- Solde Higgsfield 14/12 : 21,79. 2 images (2 crédits) lancées le 14/12 vers 01 h hors de cette session.
