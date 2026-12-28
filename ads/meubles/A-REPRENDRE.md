@@ -19,7 +19,7 @@ Note de passation : lire ce fichier au début de chaque nouvelle conversation, p
 - **Coordonnées** : WhatsApp 0794 70 93 23 ; site lamaisonduparquet.org.
 
 ## Higgsfield
-- Solde vérifié le 28/12 : **0,29 crédit** (presque vide, le client doit recharger). Ancien solde 30/10 : 54,69.
+- Solde vérifié le 28/12 : **0,04 crédit** (vide) (presque vide, le client doit recharger). Ancien solde 30/10 : 54,69.
 - Le 30/10, les générations ont été bloquées par la limite quotidienne de la « période de grâce » de l'abonnement (pas un manque de crédits). Vérifier l'abonnement si ça recommence.
 
 ## Devis
@@ -91,5 +91,5 @@ Note de passation : lire ce fichier au début de chaque nouvelle conversation, p
 ## Session 28/12
 - Pub table de nuit 12 000 DA : reel 15 s livré (0 crédit). Reels Melba beige + salon bleu livrés.
 - Têtes de lit simili cuir cognac (90×45, 5 bandes, vendues à l'unité) : montage gratuit des vraies têtes de lit sur un lit, livré. À faire : vraie photo au showroom.
-- Chambre étudiant (pièce ≈ 2,70 × 3,30 m, porte + porte-fenêtre) : 3D gratuite (lit 90 à tiroirs, bureau 110 + niche LED, armoire 2 portes) + 1 photo réaliste (0,5 crédit). **Attend :** avis du client et vraies cotes.
+- Chambre étudiant (pièce ≈ 2,70 × 3,30 m, porte + porte-fenêtre) : 3D gratuite (lit 90 à tiroirs, bureau 110 + niche LED, armoire 2 portes) + 2 photos réalistes (bureau 0,5 + coin lit 0,25 crédit). **Attend :** avis du client et vraies cotes.
 - En attente : remake vidéo EGGER (fichier vidéo + crédits), devis 054/055, cuisine K3, tél. Adel.
