@@ -112,3 +112,4 @@ Note de passation : lire ce fichier au début de chaque nouvelle conversation, p
   - 5 photos livrées (2,5 crédits). Scène 3D : scratchpad tn3d/par.html. Pièce estimée à 5,40 × 3,90 m (pas de cotes sur le plan).
 - Solde Higgsfield : ≈ 193 crédits.
 - **Chambre garçon 2** : celle de Youcef (13/12), recolorée selon les échantillons du client : caissons, joues, lit et tête de lit en H3395 chêne Corbridge naturel ; portes et tiroirs en U575 bleu profond. 4 photos livrées (2 crédits). Solde ≈ 191 crédits.
+- **Chambre fille** : la chambre de travail du 13/12 (bureau en L, bureau avec caisson et niche), recolorée en W1000 ST38 blanc Premium, d'après l'échantillon du client. 3 photos livrées (1,5 crédit). Solde ≈ 189,5 crédits.
