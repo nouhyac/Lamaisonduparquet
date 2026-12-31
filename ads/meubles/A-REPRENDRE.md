@@ -93,3 +93,14 @@ Note de passation : lire ce fichier au début de chaque nouvelle conversation, p
 - Têtes de lit simili cuir cognac (90×45, 5 bandes, vendues à l'unité) : montage gratuit des vraies têtes de lit sur un lit, livré. À faire : vraie photo au showroom.
 - Chambre étudiant (pièce ≈ 2,70 × 3,30 m, porte + porte-fenêtre) : 3D gratuite (lit 90 à tiroirs, bureau 110 + niche LED, armoire 2 portes) + 2 photos réalistes (bureau 0,5 + coin lit 0,25 crédit). **Attend :** avis du client et vraies cotes.
 - En attente : remake vidéo EGGER (fichier vidéo + crédits), devis 054/055, cuisine K3, tél. Adel.
+
+## Session 31/12 : 3 plans atelier refaits (feuilles manuscrites)
+- **Cuisine en L** (H finie 2600 = 2770 − 270) : bas + colonnes U156, hauts U222, plan quartz blanc.
+  - Bas mur 4 m : angle 650+360, 400, 500 (2 portes), 3 tiroirs 700 sous plaque, 150, 600, colonne four 620, colonne frigo 800.
+  - Hauts : 800 vide (hachuré), 360, 360, 360, 900 hotte, 600. Retour 2070 : LV 640, évier 800, LL 620.
+- **Armoire 4,80 m** H2400 P600, U222 : 8 portes de 600 → 2 bois | 4 alu noir + verre (vitrine LED) | 2 bois.
+  - Intérieur : double penderie | penderie + 4 tiroirs | 4 colonnes étagères | penderie + 4 tiroirs | penderie + 3 étagères.
+  - Le bureau collé à une colonne (petit croquis) n'est pas fait : cotes à demander.
+- **Chambre garçon** H1176 refaite selon la feuille : armoire 2000 (penderie + 3 tiroirs | étagères), lit 1200 + tête de lit 1650 × 1200 couvrant le chevet 2 tiroirs, bureau 1170 × 500 caisson 2 tiroirs.
+- 9 photos livrées (3 par projet, 0,5 crédit chacune = 4,5 crédits). Scènes 3D : scratchpad tn3d/cui.html, arm.html, gar.html.
+- Solde Higgsfield après : ≈ 195,5 crédits.
