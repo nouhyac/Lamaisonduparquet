@@ -104,3 +104,10 @@ Note de passation : lire ce fichier au début de chaque nouvelle conversation, p
 - **Chambre garçon** H1176 refaite selon la feuille : armoire 2000 (penderie + 3 tiroirs | étagères), lit 1200 + tête de lit 1650 × 1200 couvrant le chevet 2 tiroirs, bureau 1170 × 500 caisson 2 tiroirs.
 - 9 photos livrées (3 par projet, 0,5 crédit chacune = 4,5 crédits). Scènes 3D : scratchpad tn3d/cui.html, arm.html, gar.html.
 - Solde Higgsfield après : ≈ 195,5 crédits.
+- **Suite 31/12 : chambre parentale** (plan de pièce envoyé ensuite), tout en U222 :
+  - armoire 4,80 m sur le grand mur : 8 portes (2 bois | 4 alu noir + verre | 2 bois), intérieur selon le dessin en 6 caissons de 800 ;
+  - commode 1600 (2 × 800, 4 tiroirs chacune) sur le mur de la porte ;
+  - bureau 1200 × 500 avec 1 tiroir, collé à une colonne pleine hauteur (400), entre les 2 fenêtres. Colonne dessinée comme un meuble fermé : à confirmer (meuble ou poteau ?) ;
+  - lit 160 avec tête de lit et 2 chevets à 2 tiroirs.
+  - 5 photos livrées (2,5 crédits). Scène 3D : scratchpad tn3d/par.html. Pièce estimée à 5,40 × 3,90 m (pas de cotes sur le plan).
+- Solde Higgsfield : ≈ 193 crédits.
