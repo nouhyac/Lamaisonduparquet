@@ -111,3 +111,4 @@ Note de passation : lire ce fichier au début de chaque nouvelle conversation, p
   - lit 160 avec tête de lit et 2 chevets à 2 tiroirs.
   - 5 photos livrées (2,5 crédits). Scène 3D : scratchpad tn3d/par.html. Pièce estimée à 5,40 × 3,90 m (pas de cotes sur le plan).
 - Solde Higgsfield : ≈ 193 crédits.
+- **Chambre garçon 2** : celle de Youcef (13/12), recolorée selon les échantillons du client : caissons, joues, lit et tête de lit en H3395 chêne Corbridge naturel ; portes et tiroirs en U575 bleu profond. 4 photos livrées (2 crédits). Solde ≈ 191 crédits.
